@@ -1,4 +1,4 @@
-<p><img src="https://raw.githubusercontent.com/phprs-cms/cms/main/image/phprs-logo.svg" alt="phpRS" height="48"></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/phprs-cms/cms/main/image/phprs-logo-tmavy.svg"><img src="https://raw.githubusercontent.com/phprs-cms/cms/main/image/phprs-logo.svg" alt="phpRS" height="48"></picture></p>
 
 **phpRS 3** is a publishing system for online magazines, newspapers and blogs. It is written from scratch in plain PHP 8.4+ with MySQL 8 / MariaDB 10.6+ – no framework, no Composer, no npm and not a single third-party library at runtime. You upload it by FTP, open the site in a browser and the installer does the rest.
 
