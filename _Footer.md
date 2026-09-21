@@ -1,0 +1,1 @@
+[phpRS](https://phprs.eu/en/) · [Download](https://github.com/phprs-cms/cms/releases) · [Demo](https://demo.phprs.eu) · [Issues](https://github.com/phprs-cms/cms/issues) · [Report a vulnerability](https://github.com/phprs-cms/cms/security) · [Sponsor](https://github.com/sponsors/phprscms) · GPL-2.0-or-later
