@@ -85,9 +85,13 @@ and continues with the chapters Appearance to SEO and AI. **A developer** will f
 Names of screens and buttons are in **bold** and match the English administration interface. A path in the administration is written with arrows,
 for example **Settings → Mail**. Addresses and file names look `like this`.
 
-The manual describes the latest released version of the system. You will find your version number in the administration at the bottom of the **Dashboard**
-and in **Settings → Backups and updates**.
+The manual describes the latest released version of the system. You will find your version number in the footer of every administration page
+and in **Settings → Backups and updates** (the Installed version row).
+
+On administration screens there is a **Help** button next to the heading. It opens a list of the pages of this manual that relate to that screen.
+
+![The Help button next to the screen title lists the manual pages for that screen](https://raw.githubusercontent.com/phprs-cms/cms/main/docs/prirucka/en/obrazky/napoveda-k-obrazovce.webp)
 
 The manual is also published on [phprs.eu/en/docs](https://phprs.eu/en/docs/), in Czech on [phprs.eu/cs/dokumentace](https://phprs.eu/cs/dokumentace/) and in German on [phprs.eu/de/dokumentation](https://phprs.eu/de/dokumentation/).
 
-<sub>Generated from [`docs/prirucka/en`](https://github.com/phprs-cms/cms/tree/main/docs/prirucka/en) for phpRS 3.0.0-rc.1.</sub>
+<sub>Generated from [`docs/prirucka/en`](https://github.com/phprs-cms/cms/tree/main/docs/prirucka/en) for phpRS 3.0.0.</sub>

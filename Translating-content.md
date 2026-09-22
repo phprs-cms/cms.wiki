@@ -97,4 +97,4 @@ The option **in all languages** suits blocks without text, for example Advertisi
 
 ← [Site languages](Site-languages) · [Manual contents](Manual) · [SEO](SEO) →
 
-<sub>Generated from [`docs/prirucka/en/jazykove-verze/preklad-obsahu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/jazykove-verze/preklad-obsahu.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/jazykove-verze/preklad-obsahu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/jazykove-verze/preklad-obsahu.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

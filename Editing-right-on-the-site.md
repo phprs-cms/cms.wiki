@@ -72,4 +72,4 @@ The publication date does not change and the notification to readers (Web Push, 
 
 ← [Blocks and layout](Blocks-and-layout) · [Manual contents](Manual) · [Custom template](Custom-template) →
 
-<sub>Generated from [`docs/prirucka/en/vzhled/uprava-na-webu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/uprava-na-webu.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/vzhled/uprava-na-webu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/uprava-na-webu.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

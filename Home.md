@@ -2,7 +2,7 @@
 
 **phpRS 3** is a publishing system for online magazines, newspapers and blogs. It is written from scratch in plain PHP 8.4+ with MySQL 8 / MariaDB 10.6+ – no framework, no Composer, no npm and not a single third-party library at runtime. You upload it by FTP, open the site in a browser and the installer does the rest.
 
-> **Current version: 3.0.0-rc.1** (release candidate, 21 September 2026). The system is feature-complete for 3.0.0 and is being tested in production. See [Release status](Release-status).
+> **Current version: 3.0.0** (stable, 22 September 2026). See [Release status](Release-status).
 
 ## Start here
 

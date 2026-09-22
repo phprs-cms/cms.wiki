@@ -41,7 +41,7 @@ A new article is always created as a draft. Claude may publish it only with an a
 
 ## Turning it on and the token
 
-1. An administrator opens **Extensions** in the main menu, ticks **Claude connection** and saves. The extension is off by default.
+1. An administrator opens **Administration → Extensions**, ticks **Claude connection** and saves. The extension is off by default.
 2. Every user who wants to use the connection opens **My account**, the section **Claude connection**.
 3. They fill in the **Name of the new token** – for example “Claude on my laptop” – and click **Create token**.
 4. The token is shown **only once**. Copy it straight away. Only its hash is stored in the database, so it cannot be displayed later – only revoked and a new one created.
@@ -90,4 +90,4 @@ When you are not using the connection, turn the extension off. The `/mcp` addres
 
 ← [AI search engines](AI-search-engines) · [Manual contents](Manual) · [Analytics and privacy](Analytics-and-privacy) →
 
-<sub>Generated from [`docs/prirucka/en/seo-a-ai/napojeni-na-claude.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/seo-a-ai/napojeni-na-claude.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/seo-a-ai/napojeni-na-claude.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/seo-a-ai/napojeni-na-claude.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

@@ -27,7 +27,7 @@ Addresses of other services stay in the article as you wrote them.
 
 ## Loaded only after a click
 
-In place of the video the reader first sees a button – **Play video**, **Play audio** or **Show the post from …** – and below it the name of the service the content is loaded from. The content from the external service is really loaded only after the click.
+In place of the video the reader first sees a button – **Play video**, **Play audio** or **Show the post from …** with the name of the network – and below it the domain the content is loaded from. The content from the external service is really loaded only after the click.
 
 There are two reasons for this:
 
@@ -58,4 +58,4 @@ If you insert your own frame (`iframe`) in **HTML** mode, give it a `title` attr
 
 ← [Images, galleries and attachments](Images-galleries-and-attachments) · [Manual contents](Manual) · [Content types](Content-types) →
 
-<sub>Generated from [`docs/prirucka/en/psani/vkladani-obsahu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/psani/vkladani-obsahu.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/psani/vkladani-obsahu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/psani/vkladani-obsahu.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

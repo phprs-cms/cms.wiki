@@ -85,4 +85,4 @@ So write subheadings with the **H2** button, not as a bold paragraph.
 
 ← [Embedding video and social media posts](Embedding-video-and-social-media-posts) · [Manual contents](Manual) · [Sections, tags and series](Sections-tags-and-series) →
 
-<sub>Generated from [`docs/prirucka/en/psani/typy-obsahu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/psani/typy-obsahu.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/psani/typy-obsahu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/psani/typy-obsahu.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

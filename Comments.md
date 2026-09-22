@@ -1,6 +1,8 @@
 > **Manual › Newsroom** · also on [phprs.eu](https://phprs.eu/en/docs/newsroom/comments/)
 
-Comments below articles are part of the **Comments and ratings** extension, which is turned on after installation. An administrator turns it off and on under **Extensions** in the main menu. Moderation takes place in **Readers → Comments**; an editor and an administrator have access.
+Comments below articles are part of the **Comments and ratings** extension, which is turned on after installation. An administrator turns it off and on under **Administration → Extensions**. Moderation takes place in **Readers → Comments**; an editor and an administrator have access.
+
+![Readers → Comments](https://raw.githubusercontent.com/phprs-cms/cms/main/docs/prirucka/en/obrazky/komentare.webp)
 
 ## Where comments are allowed
 
@@ -91,4 +93,4 @@ The same extension adds star ratings (1–5) below articles. The system does not
 
 ← [Front page and calendar](Front-page-and-calendar) · [Manual contents](Manual) · [Account and sign-in](Account-and-sign-in) →
 
-<sub>Generated from [`docs/prirucka/en/redakce/komentare.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/redakce/komentare.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/redakce/komentare.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/redakce/komentare.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

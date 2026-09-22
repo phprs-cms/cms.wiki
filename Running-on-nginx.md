@@ -31,4 +31,4 @@ Then go through **Settings → System status** and try uploading an image, openi
 
 ← [System status](System-status) · [Manual contents](Manual) · [Security](Security) →
 
-<sub>Generated from [`docs/prirucka/en/provoz/nginx.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/provoz/nginx.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/provoz/nginx.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/provoz/nginx.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

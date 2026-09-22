@@ -43,7 +43,7 @@ The **Install phpRS 3** button creates the database tables and the `config.php` 
 
 1. The installer **deletes itself** when it finishes. If the server permissions do not allow it, it says so – then delete the `install.php` file by hand; as long as it is there, System status keeps reminding you.
 2. Sign in at `https://www.example.com/admin.php`.
-3. Turn on **Two-factor sign-in**: click your avatar in the top right corner → **My account**.
+3. Turn on **Two-factor sign-in**: clicking your avatar in the top right corner opens **My account**, section **Two-factor sign-in**.
 4. Continue with the chapter [First steps](First-steps).
 
 ## If the installation fails
@@ -57,4 +57,4 @@ The **Install phpRS 3** button creates the database tables and the `config.php` 
 
 ← [Hosting requirements](Hosting-requirements) · [Manual contents](Manual) · [First steps](First-steps) →
 
-<sub>Generated from [`docs/prirucka/en/zaciname/instalace.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/zaciname/instalace.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/zaciname/instalace.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/zaciname/instalace.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

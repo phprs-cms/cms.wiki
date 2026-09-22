@@ -2,6 +2,8 @@
 
 phpRS can update itself. Every package is signed by the publisher and the system installs only a package whose signature matches – it rejects a forged or damaged one.
 
+![Settings → Backups and updates](https://raw.githubusercontent.com/phprs-cms/cms/main/docs/prirucka/en/obrazky/aktualizace-a-zalohy.webp)
+
 ## How it works
 
 - Twice a day the system asks at `https://phprs.eu/aktualizace.json` whether a new version has been released. It sends nothing but its own version number in the request header.
@@ -10,7 +12,7 @@ phpRS can update itself. Every package is signed by the publisher and the system
 
 ## One-button update
 
-**Settings → Backups and updates.** When a new version is available, you see its number, the list of changes and a button to install it. After you confirm:
+**Settings → Backups and updates.** When a new version is available, you see its number, the list of changes and the **Update to** button with the version number. After you confirm:
 
 1. a database backup is created,
 2. the package is downloaded and its checksum and signature are verified,
@@ -45,4 +47,4 @@ A report after your own change to the core is fine only if you know about that c
 
 ← [First steps](First-steps) · [Manual contents](Manual) · [Moving the site to another hosting or domain](Moving-the-site-to-another-hosting-or-domain) →
 
-<sub>Generated from [`docs/prirucka/en/zaciname/aktualizace.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/zaciname/aktualizace.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/zaciname/aktualizace.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/zaciname/aktualizace.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

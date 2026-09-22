@@ -12,6 +12,7 @@ Everything below is part of one package. Less common features are built-in **ext
 - **In brief and Q&A** – a bullet summary and a question-and-answer block with structured data.
 - **Series and author pages** – instalments with navigation; every author has a page with a bio. ([Sections, tags and series](Sections-tags-and-series))
 - **Downloadable attachments** up to 200 MB; executables, HTML and SVG are refused.
+- **Media library with search** – folders, “used in this article”, search by title, caption or file name right from the editor.
 
 ## Newsroom
 → [Roles and permissions](Roles-and-permissions) · [Handover and review](Handover-and-review) · [Front page and calendar](Front-page-and-calendar)
@@ -21,6 +22,7 @@ Everything below is part of one package. Less common features are built-in **ext
 - **Editorial calendar and front page** – two clear screens next to the articles.
 - **Editing directly on the site** – fix a typo on the page where you found it. ([Editing right on the site](Editing-right-on-the-site))
 - **Command palette** – Ctrl/⌘+K to find an article, start a new one or jump to a setting.
+- **Article list filters** – status, section, language version, headline and “only mine”.
 - **Bulk actions and audit log**, **broken link check** in the background.
 - **Contextual help** – a help button next to every screen title opens the related manual pages.
 

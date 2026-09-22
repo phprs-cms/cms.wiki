@@ -84,4 +84,4 @@ You can also support the development financially through GitHub Sponsors. The li
 
 ← [Tests and releases](Tests-and-releases) · [Manual contents](Manual)
 
-<sub>Generated from [`docs/prirucka/en/pro-vyvojare/jak-prispet.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/pro-vyvojare/jak-prispet.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/pro-vyvojare/jak-prispet.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/pro-vyvojare/jak-prispet.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

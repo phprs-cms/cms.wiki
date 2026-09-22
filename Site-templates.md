@@ -29,7 +29,7 @@ Together with the template, the page layout that belongs to it is set (see the t
 What stays unchanged:
 
 - all content – articles, pages, sections, media, comments,
-- the blocks and their settings,
+- the blocks and their settings (only the block zone of a removed column changes),
 - the logo, site icon, main colour, fonts and dark mode from [Site identity](Site-identity),
 - article templates (Long read, Photo story, Interview) and content types – they work in all three templates,
 - page addresses, SEO, analytics and the cookie banner.
@@ -95,4 +95,4 @@ If the template that is set is not in the `layout/` folder (for example because 
 
 ← [Account and sign-in](Account-and-sign-in) · [Manual contents](Manual) · [Site identity](Site-identity) →
 
-<sub>Generated from [`docs/prirucka/en/vzhled/sablony.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/sablony.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/vzhled/sablony.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/sablony.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

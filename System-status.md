@@ -2,6 +2,8 @@
 
 **Settings → System status** is the first place to look after installation, after moving the site and whenever something behaves strangely. Every row has a status – *OK*, *warning* or *error* – and an explanation of what to do about it.
 
+![Settings → System status](https://raw.githubusercontent.com/phprs-cms/cms/main/docs/prirucka/en/obrazky/stav-systemu.webp)
+
 ## What is checked
 
 | Group | Rows |
@@ -17,13 +19,13 @@ An **error** means that a part of the system does not work. A **warning** is a r
 ## Other parts of the page
 
 - **Mail** – sends a test e-mail to the newsroom address.
-- **Error log** – the last few errors the system caught. When an error occurs, a visitor sees only a general apology; the details are here and in the file `storage/log/chyby.log`. The log can be cleared.
+- **Error log** – the last 40 error records the system caught. When an error occurs, a visitor sees only a general apology; the details are here and in the file `storage/log/chyby.log`. The **Clear the log** button deletes it.
 - **Background jobs (cron)** – the address for cron, see [Background jobs](Background-jobs-cron).
 - **Monitoring** – an address with the status in JSON format.
 
 ## Monitoring
 
-After you create an access token, the status is available at
+After you create an access token (the **Create token** button), the status is available at
 
 ```
 https://www.example.com/stav.json?token=…
@@ -35,4 +37,4 @@ The response contains the overall `stav`, `verze`, `cas` and the array `kontroly
 
 ← [Background jobs (cron)](Background-jobs-cron) · [Manual contents](Manual) · [Running on nginx](Running-on-nginx) →
 
-<sub>Generated from [`docs/prirucka/en/provoz/stav-systemu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/provoz/stav-systemu.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/provoz/stav-systemu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/provoz/stav-systemu.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

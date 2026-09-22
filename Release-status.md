@@ -1,28 +1,29 @@
-## Current: 3.0.0-rc.1 (release candidate)
+## Current: 3.0.0 (stable)
 
-Released on **21 September 2026** – [download and change log](https://github.com/phprs-cms/cms/releases/tag/v3.0.0-rc.1).
+Released on **22 September 2026** – [download and release notes](https://github.com/phprs-cms/cms/releases/tag/v3.0.0).
 
-The release candidate is feature-complete for 3.0.0. Unless testing finds a problem, 3.0.0 will be the same code with the version number changed. Keep backups and please report anything that goes wrong in [Issues](https://github.com/phprs-cms/cms/issues).
+The first stable release of phpRS 3. Installations on a 3.0.0 beta or release candidate are offered the update in **Settings → Backups and updates**; the database is migrated automatically.
 
-**New in rc.1** (compared with beta.8):
+**New since 3.0.0-rc.1:**
 
-- **Subscriptions through Stripe** – hosted Checkout and customer portal, a signed webhook (`/platba/stripe`) that turns on and renews reader subscriptions, an idempotent payment log; only subscriptions created by the site itself are accepted. No libraries; keys are stored as secrets and are not part of the site export. See [Payments with Stripe](Payments-with-Stripe).
-- **Contextual help** – a button next to every screen title offers the related pages of the manual.
-- **Settings → Readers and payments** – its own tab instead of a collapsed section.
-- Revenue and Readers screens show the payment state; the GDPR tool lists payments and anonymises them on erasure.
+- The manual on [phprs.eu](https://phprs.eu/en/docs/) and in this wiki has screenshots, and was checked screen by screen against the administration.
+- Article list: filter by language version.
+- Media dialog in the editor: search by title, caption or file name.
+- Numbers and file sizes follow the language of the administration.
+- Ad network code waits for marketing-cookie consent, also with an external consent service.
+- Translated access areas in the user form, unified button labels, remaining texts translated.
 
-Existing installations update from the administration (**Settings → Backups and updates**); the database is migrated automatically.
+## Help wanted
 
-## Help wanted for testing
-
-- **Stripe in test mode** – the integration is tested against a local mock of the Stripe API. Reports from sites trying it with Stripe test keys are very welcome.
+- **Stripe** – the integration is tested against a local mock of the Stripe API. Reports from sites using it with real (or test-mode) keys are very welcome.
 - **nginx** – the sample configuration `system/nginx.priklad.conf` needs confirmation on real servers.
-- **Translations** – the administration and the manual are in Czech, English and German (Slovak administration too); corrections from native speakers help.
+- **Translations** – corrections from native speakers of English, German and Slovak help.
 
 ## Release history
 
 | Version | Date | Highlights |
 | --- | --- | --- |
+| [3.0.0](https://github.com/phprs-cms/cms/releases/tag/v3.0.0) | 2026-09-22 | Stable release; manual with screenshots, language filter, media search |
 | [3.0.0-rc.1](https://github.com/phprs-cms/cms/releases/tag/v3.0.0-rc.1) | 2026-09-21 | Stripe subscriptions, contextual help |
 | [3.0.0-beta.8](https://github.com/phprs-cms/cms/releases/tag/v3.0.0-beta.8) | 2026-09-21 | Import from WordPress, site export, complete manual in cs/en/de |
 | [3.0.0-beta.7](https://github.com/phprs-cms/cms/releases/tag/v3.0.0-beta.7) | 2026-09-21 | Article template chosen as cards above the title, links in messages, fixes |
@@ -35,7 +36,6 @@ Existing installations update from the administration (**Settings → Backups an
 
 ## After 3.0.0
 
-- Screenshots in the manual (localised for each language).
 - Passkeys as a full replacement for the password are planned for 3.1 (in 3.0 they are the second sign-in step).
 
 Only the latest release is supported with security fixes – see [Security model](Security-model).

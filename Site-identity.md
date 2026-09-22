@@ -4,6 +4,8 @@ The **Appearance → Site identity** screen brings together what sets your site 
 
 The form has the sections **Template**, **Logo**, **Color**, **Dark mode**, **Font** and **Preview**. Everything is saved at once with the **Save** button; the **View site** link next to it opens the site in a new window. Choosing a template is described on the page [Site templates](Site-templates).
 
+![Appearance → Site identity](https://raw.githubusercontent.com/phprs-cms/cms/main/docs/prirucka/en/obrazky/identita-webu.webp)
+
 ## Logo and icon
 
 | Field | What it is for |
@@ -90,4 +92,4 @@ The **Preview** section shows a section label, a headline, a paragraph with a li
 
 ← [Site templates](Site-templates) · [Manual contents](Manual) · [Blocks and layout](Blocks-and-layout) →
 
-<sub>Generated from [`docs/prirucka/en/vzhled/identita-webu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/identita-webu.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/vzhled/identita-webu.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/identita-webu.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

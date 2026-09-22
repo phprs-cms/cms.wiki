@@ -118,4 +118,4 @@ The setup is described on the page [Claude connection](Claude-connection). The r
 
 ← [Editing right on the site](Editing-right-on-the-site) · [Manual contents](Manual) · [Reader accounts](Reader-accounts) →
 
-<sub>Generated from [`docs/prirucka/en/vzhled/vlastni-sablona.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/vlastni-sablona.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/vzhled/vlastni-sablona.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/vzhled/vlastni-sablona.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

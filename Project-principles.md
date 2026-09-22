@@ -104,4 +104,4 @@ When changing behaviour or a label in the administration, update the manual in `
 
 ← [Project structure](Project-structure) · [Manual contents](Manual) · [Tests and releases](Tests-and-releases) →
 
-<sub>Generated from [`docs/prirucka/en/pro-vyvojare/zasady.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/pro-vyvojare/zasady.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/pro-vyvojare/zasady.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/pro-vyvojare/zasady.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>

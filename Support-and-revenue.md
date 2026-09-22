@@ -4,6 +4,8 @@ A site can live on subscriptions, on voluntary contributions from readers and on
 
 phpRS neither accepts nor processes voluntary contributions and does not see who contributed how much. The Support us block is an appeal with a button that takes the reader to where the payment takes place. Subscriptions are different: readers can pay for them by card through the Stripe service and the site turns them on and extends them by itself – see [Payments with Stripe](Payments-with-Stripe).
 
+![Readers → Revenue](https://raw.githubusercontent.com/phprs-cms/cms/main/docs/prirucka/en/obrazky/prijmy.webp)
+
 ## The Support us block
 
 The block outputs a short appeal and a button with a heart. It needs no extension.
@@ -37,7 +39,7 @@ Until you fill in the **Where the button leads** field, the block shows only the
 - In the right column as a permanent reminder.
 - With the **Only in section** field you can restrict it to a section, with the **Pages** field for instance to the home page only.
 
-Edit the block in the visual editor. The form-based list of blocks does not offer the fields for the button – see [Blocks and layout](Blocks-and-layout).
+Edit the block in the visual editor. The form-based list of blocks offers **Button text**, **Where the button leads** and the call-to-action text – see [Blocks and layout](Blocks-and-layout).
 
 On a multilingual site have a separate block for every language and use the **Language version** field to determine where each one is shown. The default texts are translated by themselves; your own appeal is not.
 
@@ -52,7 +54,7 @@ On a multilingual site have a separate block for every language and use the **La
 | **Advertising** | impressions of active ads; below it the number of active ads and clicks | **Advertising** |
 | **Newsletter** | confirmed subscribers | **Newsletter** |
 
-For an extension that is turned off, the link **Turn on in Extensions** leads to the **Extensions** area. The Voluntary support card is on as soon as there is at least one shown Support us block on the site.
+For an extension that is turned off, the link **Turn on in Extensions** leads to **Administration → Extensions**. The Voluntary support card is on as soon as there is at least one shown Support us block on the site.
 
 The Subscription card points out with the message **The place where readers get a subscription is not filled in.** when the address in **Settings → Readers and payments** is missing and payments through Stripe are not turned on either. Without it a reader does not see the **Get a subscription** button on a locked article. The procedure is on the page [Locked content and subscriptions](Locked-content-and-subscriptions).
 
@@ -74,4 +76,4 @@ The only amounts in the overview are subscription payments received through Stri
 
 ← [Advertising](Advertising) · [Manual contents](Manual) · [Payments with Stripe](Payments-with-Stripe) →
 
-<sub>Generated from [`docs/prirucka/en/ctenari-a-prijmy/podpora-a-prijmy.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/ctenari-a-prijmy/podpora-a-prijmy.md) for phpRS 3.0.0-rc.1. Edit the source file, not this page.</sub>
+<sub>Generated from [`docs/prirucka/en/ctenari-a-prijmy/podpora-a-prijmy.md`](https://github.com/phprs-cms/cms/blob/main/docs/prirucka/en/ctenari-a-prijmy/podpora-a-prijmy.md) for phpRS 3.0.0. Edit the source file, not this page.</sub>
